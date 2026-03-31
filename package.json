@@ -21,7 +21,7 @@
     "better-sqlite3": "^12.4.6",
     "motion-v": "^1.7.3",
     "nuxt": "^4.2.2",
-    "nuxt-og-image": "^5.1.12"
+    "nuxt-og-image": "^6.2.5"
   },
   "devDependencies": {
     "@nuxt/eslint": "^1.10.0",
